@@ -1,11 +1,6 @@
-def input_temperature(temp=None):
+def input_temperature(temp):
     print(f"Input given is: {temp}")
-    try:
-        temperature = int(temp)
-    except ValueError:
-        print(f"Input Error. Invalid literal for int() with base 10: {temp}\n")
-        return
-    return temperature
+    return int(temp)
 
 
 def test_temperature():
@@ -13,7 +8,7 @@ def test_temperature():
         print(f"Temperature is now: '{input_temperature('25')}'\n")
         input_temperature("abc")
     except Exception as e:
-        print(f"An error occurred: {e}\n")
+        print(f"Input Error: {e}\n")
 
 
 def main():
