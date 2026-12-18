@@ -1,5 +1,5 @@
 def input_temperature(temp):
-    print(f"Input given is: {temp}")
+    print(f"Input given is: {temp}°C")
     return int(temp)
 
 
