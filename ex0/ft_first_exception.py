@@ -1,11 +1,11 @@
 def input_temperature(temp):
-    print(f"Input given is: {temp}°C")
+    print(f"Input given is: {temp}")
     return int(temp)
 
 
 def test_temperature():
     try:
-        print(f"Temperature is now: '{input_temperature('25')}'\n")
+        print(f"Temperature is now: '{input_temperature('25')}°C'\n")
         input_temperature("abc")
     except Exception as e:
         print(f"Input Error: {e}\n")

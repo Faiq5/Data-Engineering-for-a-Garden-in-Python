@@ -4,7 +4,7 @@ def garden_operations(operation_number):
     elif operation_number == 1:
         10 / 0
     elif operation_number == 2:
-        open("non_existent_file.txt")
+        open("Epstein_file.txt")
     elif operation_number == 3:
         123 + "hello"
     else:
@@ -12,7 +12,7 @@ def garden_operations(operation_number):
 
 
 def test_error_types():
-    print("===Garden Operations Error Testing===")
+    print("===Garden Operations Error Testing===\n")
     for i in range(0, 5):
         print(f"Testing Operation {i}:")
         try:
